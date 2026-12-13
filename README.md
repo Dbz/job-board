@@ -92,7 +92,7 @@ A niche board for GPU/CUDA, ML-systems, inference and performance-engineering ro
 
 Free job search platform with AI search, a Kanban application tracker, and career tools in one place.
 
-### [HeyRole](https://heyrole.ai/)
+### [remoteYes](https://remoteyes.io/)
 
 Remote job board with free public browsing, location and role filters, an optional AI job-search assistant, and links to original postings. Eligibility depends on each listing.
 
