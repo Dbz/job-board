@@ -108,6 +108,10 @@ Job board for doctors: US physician jobs by specialty and state, with pay shown 
 
 IT jobs across the EU, UK and Switzerland read hourly from employers' own job boards (Greenhouse, Lever, Ashby, Workable and more), with visa sponsorship and relocation filters. Free to search.
 
+### [Jobs Every Hour](https://jobseveryhour.com/)
+
+About 900,000 openings in every field, tech included, read from employers' own careers pages, so each listing links straight to the company. Filters for pay, remote and visa sponsorship. Free, no sign-up.
+
 #### Honorable mentions
 
  - [Who Is Hiring?](https://whoishiring.io/) like HN Hiring aims to cover the job posts on HN. It seems to be updated less often, but the UI/UX looks great.
