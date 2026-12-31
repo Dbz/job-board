@@ -108,6 +108,10 @@ Job board for doctors: US physician jobs by specialty and state, with pay shown 
 
 IT jobs across the EU, UK and Switzerland read hourly from employers' own job boards (Greenhouse, Lever, Ashby, Workable and more), with visa sponsorship and relocation filters. Free to search.
 
+### [Remoet](https://www.remoet.dev/)
+
+Tech jobs from companies' own careers pages, rechecked daily, with tech stack and remote filters.
+
 #### Honorable mentions
 
  - [Who Is Hiring?](https://whoishiring.io/) like HN Hiring aims to cover the job posts on HN. It seems to be updated less often, but the UI/UX looks great.
