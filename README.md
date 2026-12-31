@@ -108,6 +108,10 @@ Job board for doctors: US physician jobs by specialty and state, with pay shown 
 
 IT jobs across the EU, UK and Switzerland read hourly from employers' own job boards (Greenhouse, Lever, Ashby, Workable and more), with visa sponsorship and relocation filters. Free to search.
 
+### [Otto Sensei](https://www.ottosensei.com)
+
+Job board with 1.9 million open jobs, checked every day. Search is free and needs no account; apply links need a paid plan.
+
 #### Honorable mentions
 
  - [Who Is Hiring?](https://whoishiring.io/) like HN Hiring aims to cover the job posts on HN. It seems to be updated less often, but the UI/UX looks great.
